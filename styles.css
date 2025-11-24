@@ -1,0 +1,48 @@
+body{
+    background-color: rgb(59, 72, 190);
+    color: azure;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+
+    --primary-color: #ea580c;
+}
+
+.heading {
+    font-size: 52px;
+    color: var(--primary-color);
+}
+
+.your-word-text {
+    margin: 64px 0px 8px 0px;
+    font-size: 18px;
+
+}
+
+.word {
+    margin: 0 0 64px 0;
+    font-size: 40px;
+}
+
+
+.button {
+    padding: 14px 62px;
+    background-color: var(--primary-color);
+    color: azure;
+    font-size: 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+.previous-words {
+    margin: 48px auto 0;
+    max-width: 500px;
+    line-height:20px ;
+    font-weight: 600;
+}
+
+.old-words {
+    font-weight: 400;
+}
